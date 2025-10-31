@@ -15,7 +15,7 @@ class Config(BaseConfig):
 
         self.loss_type = "CrossEntropyLoss"
 
-        self.checkpoint_dir = "working/checkpoints/IEMOCAP"
+        self.checkpoint_dir = "/gpfs/projects/p32826/MemoCMT/checkpoints/ESD"
 
         self.model_type = "MemoCMT"
 
@@ -30,8 +30,8 @@ class Config(BaseConfig):
         self.fusion_dim: int = 768
 
         # Dataset
-        self.data_name: str = "IEMOCAP"
-        self.data_root: str = "working/dataset/IEMOCAP_preprocessed"
+        self.data_name: str = "ESD"
+        self.data_root: str = "/gpfs/projects/p32826/MemoCMT/ESD_preprocessed"
         self.data_valid: str = "val.pkl"
         self.text_max_length: int = 297
         self.audio_max_length: int = 128000  # 160220

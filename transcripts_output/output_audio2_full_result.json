@@ -1,0 +1,994 @@
+{
+  "text": " I think the FTP could wind it for this reason, but I don't think it's necessarily. I don't know, it depends, because we can still have a higher accuracy rate, but like specific metrics like precision. So I think if this is like, if the accuracy rate is actually 90 percent, they could argue that it was maybe, but it might just be true, you know? It isn't necessarily that important. Yeah. Like, especially like for consumer products and not going to be familiar with. Yeah, yeah. Like, what are the prospects? Yeah. So we have applications to do anything. Yeah. Yeah. Yeah. Yeah, yeah. yeah yeah project. people disclosure like , other things I mean they would definitely tell. Yeah would say the yeah yeah one study yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah mostly quite happy with packaging that don't that shouldn't be indicated to yeah the to rely on yeah um i would say that's like make sure that okay",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 27.0,
+      "text": " I think the FTP could wind it for this reason, but I don't think it's necessarily.",
+      "tokens": [
+        50365,
+        286,
+        519,
+        264,
+        479,
+        16804,
+        727,
+        2468,
+        309,
+        337,
+        341,
+        1778,
+        11,
+        457,
+        286,
+        500,
+        380,
+        519,
+        309,
+        311,
+        4725,
+        13,
+        51715
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.8109988403320313,
+      "compression_ratio": 1.0123456790123457,
+      "no_speech_prob": 3.7143842689102424e-12
+    },
+    {
+      "id": 1,
+      "seek": 2700,
+      "start": 27.0,
+      "end": 39.0,
+      "text": " I don't know, it depends, because we can still have a higher accuracy rate, but like specific metrics like precision.",
+      "tokens": [
+        50365,
+        286,
+        500,
+        380,
+        458,
+        11,
+        309,
+        5946,
+        11,
+        570,
+        321,
+        393,
+        920,
+        362,
+        257,
+        2946,
+        14170,
+        3314,
+        11,
+        457,
+        411,
+        2685,
+        16367,
+        411,
+        18356,
+        13,
+        50965
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40542117032137787,
+      "compression_ratio": 1.4775280898876404,
+      "no_speech_prob": 7.699810298904264e-13
+    },
+    {
+      "id": 2,
+      "seek": 2700,
+      "start": 39.0,
+      "end": 54.0,
+      "text": " So I think if this is like, if the accuracy rate is actually 90 percent, they could argue that it was maybe, but it might just be true, you know?",
+      "tokens": [
+        50965,
+        407,
+        286,
+        519,
+        498,
+        341,
+        307,
+        411,
+        11,
+        498,
+        264,
+        14170,
+        3314,
+        307,
+        767,
+        4289,
+        3043,
+        11,
+        436,
+        727,
+        9695,
+        300,
+        309,
+        390,
+        1310,
+        11,
+        457,
+        309,
+        1062,
+        445,
+        312,
+        2074,
+        11,
+        291,
+        458,
+        30,
+        51715
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40542117032137787,
+      "compression_ratio": 1.4775280898876404,
+      "no_speech_prob": 7.699810298904264e-13
+    },
+    {
+      "id": 3,
+      "seek": 5400,
+      "start": 54.0,
+      "end": 57.0,
+      "text": " It isn't necessarily that important.",
+      "tokens": [
+        50365,
+        467,
+        1943,
+        380,
+        4725,
+        300,
+        1021,
+        13,
+        50515
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5877763710769952,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 1.0160765458178123e-12
+    },
+    {
+      "id": 4,
+      "seek": 5400,
+      "start": 57.0,
+      "end": 58.0,
+      "text": " Yeah.",
+      "tokens": [
+        50515,
+        865,
+        13,
+        50565
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5877763710769952,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 1.0160765458178123e-12
+    },
+    {
+      "id": 5,
+      "seek": 5400,
+      "start": 58.0,
+      "end": 62.0,
+      "text": " Like, especially like for consumer products and not going to be familiar with.",
+      "tokens": [
+        50565,
+        1743,
+        11,
+        2318,
+        411,
+        337,
+        9711,
+        3383,
+        293,
+        406,
+        516,
+        281,
+        312,
+        4963,
+        365,
+        13,
+        50765
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5877763710769952,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 1.0160765458178123e-12
+    },
+    {
+      "id": 6,
+      "seek": 5400,
+      "start": 62.0,
+      "end": 63.0,
+      "text": " Yeah, yeah.",
+      "tokens": [
+        50765,
+        865,
+        11,
+        1338,
+        13,
+        50815
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5877763710769952,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 1.0160765458178123e-12
+    },
+    {
+      "id": 7,
+      "seek": 5400,
+      "start": 63.0,
+      "end": 65.0,
+      "text": " Like, what are the prospects?",
+      "tokens": [
+        50815,
+        1743,
+        11,
+        437,
+        366,
+        264,
+        32933,
+        30,
+        50915
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5877763710769952,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 1.0160765458178123e-12
+    },
+    {
+      "id": 8,
+      "seek": 5400,
+      "start": 65.0,
+      "end": 66.0,
+      "text": " Yeah.",
+      "tokens": [
+        50915,
+        865,
+        13,
+        50965
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5877763710769952,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 1.0160765458178123e-12
+    },
+    {
+      "id": 9,
+      "seek": 6600,
+      "start": 66.0,
+      "end": 76.0,
+      "text": " So we have applications to do anything.",
+      "tokens": [
+        50365,
+        407,
+        321,
+        362,
+        5821,
+        281,
+        360,
+        1340,
+        13,
+        50865
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7607353528340658,
+      "compression_ratio": 0.8297872340425532,
+      "no_speech_prob": 7.07238694691581e-12
+    },
+    {
+      "id": 10,
+      "seek": 7600,
+      "start": 76.0,
+      "end": 77.0,
+      "text": " Yeah.",
+      "tokens": [
+        50365,
+        865,
+        13,
+        50415
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6102511405944824,
+      "compression_ratio": 0.6875,
+      "no_speech_prob": 9.351027764614717e-12
+    },
+    {
+      "id": 11,
+      "seek": 7600,
+      "start": 77.0,
+      "end": 78.0,
+      "text": " Yeah.",
+      "tokens": [
+        50415,
+        865,
+        13,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6102511405944824,
+      "compression_ratio": 0.6875,
+      "no_speech_prob": 9.351027764614717e-12
+    },
+    {
+      "id": 12,
+      "seek": 7800,
+      "start": 78.0,
+      "end": 79.0,
+      "text": " Yeah.",
+      "tokens": [
+        50365,
+        865,
+        13,
+        50415
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.861298402150472,
+      "compression_ratio": 0.8095238095238095,
+      "no_speech_prob": 9.574610201901201e-12
+    },
+    {
+      "id": 13,
+      "seek": 7800,
+      "start": 79.0,
+      "end": 91.0,
+      "text": " Yeah, yeah.",
+      "tokens": [
+        50415,
+        865,
+        11,
+        1338,
+        13,
+        51015
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.861298402150472,
+      "compression_ratio": 0.8095238095238095,
+      "no_speech_prob": 9.574610201901201e-12
+    },
+    {
+      "id": 14,
+      "seek": 9100,
+      "start": 91.0,
+      "end": 102.9,
+      "text": " yeah",
+      "tokens": [
+        50365,
+        1338,
+        50960
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.9375975131988525,
+      "compression_ratio": 0.6,
+      "no_speech_prob": 6.04921807090264e-11
+    },
+    {
+      "id": 15,
+      "seek": 9100,
+      "start": 102.9,
+      "end": 109.06,
+      "text": " yeah",
+      "tokens": [
+        50960,
+        1338,
+        51268
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.9375975131988525,
+      "compression_ratio": 0.6,
+      "no_speech_prob": 6.04921807090264e-11
+    },
+    {
+      "id": 16,
+      "seek": 10906,
+      "start": 109.06,
+      "end": 139.04,
+      "text": " project.",
+      "tokens": [
+        50365,
+        1716,
+        13,
+        51864
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.342633056640625,
+      "compression_ratio": 0.5,
+      "no_speech_prob": 6.401531214839107e-12
+    },
+    {
+      "id": 17,
+      "seek": 13906,
+      "start": 139.06,
+      "end": 141.58,
+      "text": " people disclosure like ,",
+      "tokens": [
+        50365,
+        561,
+        30392,
+        411,
+        3182,
+        50491
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.6154364013671874,
+      "compression_ratio": 1.0963855421686748,
+      "no_speech_prob": 8.723482006200989e-13
+    },
+    {
+      "id": 18,
+      "seek": 13906,
+      "start": 143.38,
+      "end": 152.1,
+      "text": " other things I mean they would definitely tell.",
+      "tokens": [
+        50581,
+        661,
+        721,
+        286,
+        914,
+        436,
+        576,
+        2138,
+        980,
+        13,
+        51017
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.6154364013671874,
+      "compression_ratio": 1.0963855421686748,
+      "no_speech_prob": 8.723482006200989e-13
+    },
+    {
+      "id": 19,
+      "seek": 13906,
+      "start": 156.1,
+      "end": 158.06,
+      "text": " Yeah would say the",
+      "tokens": [
+        51217,
+        865,
+        576,
+        584,
+        264,
+        51315
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.6154364013671874,
+      "compression_ratio": 1.0963855421686748,
+      "no_speech_prob": 8.723482006200989e-13
+    },
+    {
+      "id": 20,
+      "seek": 15806,
+      "start": 158.06,
+      "end": 162.06,
+      "text": " yeah",
+      "tokens": [
+        50365,
+        1338,
+        50565
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 21,
+      "seek": 15806,
+      "start": 162.06,
+      "end": 164.06,
+      "text": " yeah",
+      "tokens": [
+        50565,
+        1338,
+        50665
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 22,
+      "seek": 15806,
+      "start": 164.06,
+      "end": 166.06,
+      "text": " one study",
+      "tokens": [
+        50665,
+        472,
+        2979,
+        50765
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 23,
+      "seek": 15806,
+      "start": 166.06,
+      "end": 170.06,
+      "text": " yeah",
+      "tokens": [
+        50765,
+        1338,
+        50965
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 24,
+      "seek": 15806,
+      "start": 170.06,
+      "end": 174.06,
+      "text": " yeah",
+      "tokens": [
+        50965,
+        1338,
+        51165
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 25,
+      "seek": 15806,
+      "start": 174.06,
+      "end": 176.06,
+      "text": " yeah",
+      "tokens": [
+        51165,
+        1338,
+        51265
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 26,
+      "seek": 15806,
+      "start": 176.06,
+      "end": 178.06,
+      "text": " yeah",
+      "tokens": [
+        51265,
+        1338,
+        51365
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 27,
+      "seek": 15806,
+      "start": 178.06,
+      "end": 180.06,
+      "text": " yeah",
+      "tokens": [
+        51365,
+        1338,
+        51465
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 28,
+      "seek": 15806,
+      "start": 180.06,
+      "end": 182.06,
+      "text": " yeah",
+      "tokens": [
+        51465,
+        1338,
+        51565
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 29,
+      "seek": 15806,
+      "start": 182.06,
+      "end": 184.06,
+      "text": " yeah",
+      "tokens": [
+        51565,
+        1338,
+        51665
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.7406213355786873,
+      "compression_ratio": 1.9285714285714286,
+      "no_speech_prob": 3.205239199055576e-11
+    },
+    {
+      "id": 30,
+      "seek": 18406,
+      "start": 184.06,
+      "end": 186.06,
+      "text": " yeah",
+      "tokens": [
+        50365,
+        1338,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.477039212765901,
+      "compression_ratio": 2.125,
+      "no_speech_prob": 4.067965148762953e-12
+    },
+    {
+      "id": 31,
+      "seek": 18406,
+      "start": 186.06,
+      "end": 188.06,
+      "text": " yeah",
+      "tokens": [
+        50465,
+        1338,
+        50565
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.477039212765901,
+      "compression_ratio": 2.125,
+      "no_speech_prob": 4.067965148762953e-12
+    },
+    {
+      "id": 32,
+      "seek": 18406,
+      "start": 188.06,
+      "end": 190.06,
+      "text": " yeah",
+      "tokens": [
+        50565,
+        1338,
+        50665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.477039212765901,
+      "compression_ratio": 2.125,
+      "no_speech_prob": 4.067965148762953e-12
+    },
+    {
+      "id": 33,
+      "seek": 18406,
+      "start": 190.06,
+      "end": 192.06,
+      "text": " yeah",
+      "tokens": [
+        50665,
+        1338,
+        50765
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.477039212765901,
+      "compression_ratio": 2.125,
+      "no_speech_prob": 4.067965148762953e-12
+    },
+    {
+      "id": 34,
+      "seek": 18406,
+      "start": 196.06,
+      "end": 198.06,
+      "text": " yeah",
+      "tokens": [
+        50965,
+        1338,
+        51065
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.477039212765901,
+      "compression_ratio": 2.125,
+      "no_speech_prob": 4.067965148762953e-12
+    },
+    {
+      "id": 35,
+      "seek": 18406,
+      "start": 198.06,
+      "end": 200.06,
+      "text": " yeah",
+      "tokens": [
+        51065,
+        1338,
+        51165
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.477039212765901,
+      "compression_ratio": 2.125,
+      "no_speech_prob": 4.067965148762953e-12
+    },
+    {
+      "id": 36,
+      "seek": 18406,
+      "start": 200.06,
+      "end": 202.06,
+      "text": " yeah",
+      "tokens": [
+        51165,
+        1338,
+        51265
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.477039212765901,
+      "compression_ratio": 2.125,
+      "no_speech_prob": 4.067965148762953e-12
+    },
+    {
+      "id": 37,
+      "seek": 20206,
+      "start": 202.06,
+      "end": 208.06,
+      "text": " yeah",
+      "tokens": [
+        50365,
+        1338,
+        50665
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 38,
+      "seek": 20206,
+      "start": 208.06,
+      "end": 210.06,
+      "text": " yeah",
+      "tokens": [
+        50665,
+        1338,
+        50765
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 39,
+      "seek": 20206,
+      "start": 210.06,
+      "end": 212.06,
+      "text": " mostly",
+      "tokens": [
+        50765,
+        5240,
+        50865
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 40,
+      "seek": 20206,
+      "start": 212.06,
+      "end": 214.06,
+      "text": " quite happy with packaging that",
+      "tokens": [
+        50865,
+        1596,
+        2055,
+        365,
+        16836,
+        300,
+        50965
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 41,
+      "seek": 20206,
+      "start": 214.06,
+      "end": 216.06,
+      "text": " don't",
+      "tokens": [
+        50965,
+        500,
+        380,
+        51065
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 42,
+      "seek": 20206,
+      "start": 216.06,
+      "end": 217.06,
+      "text": " that",
+      "tokens": [
+        51065,
+        300,
+        51115
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 43,
+      "seek": 20206,
+      "start": 217.06,
+      "end": 220.06,
+      "text": " shouldn't be indicated to",
+      "tokens": [
+        51115,
+        4659,
+        380,
+        312,
+        16176,
+        281,
+        51265
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 44,
+      "seek": 20206,
+      "start": 220.06,
+      "end": 222.06,
+      "text": " yeah",
+      "tokens": [
+        51265,
+        1338,
+        51365
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 45,
+      "seek": 20206,
+      "start": 222.06,
+      "end": 224.06,
+      "text": " the",
+      "tokens": [
+        51365,
+        264,
+        51465
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 46,
+      "seek": 20206,
+      "start": 224.06,
+      "end": 226.06,
+      "text": " to rely on",
+      "tokens": [
+        51465,
+        281,
+        10687,
+        322,
+        51565
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 47,
+      "seek": 20206,
+      "start": 226.06,
+      "end": 228.06,
+      "text": " yeah",
+      "tokens": [
+        51565,
+        1338,
+        51665
+      ],
+      "temperature": 0.8,
+      "avg_logprob": -0.8875520125679348,
+      "compression_ratio": 1.2790697674418605,
+      "no_speech_prob": 2.9326059809708926e-12
+    },
+    {
+      "id": 48,
+      "seek": 22806,
+      "start": 228.06,
+      "end": 242.06,
+      "text": " um",
+      "tokens": [
+        50365,
+        1105,
+        51065
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9683753742891199,
+      "compression_ratio": 0.9318181818181818,
+      "no_speech_prob": 1.4535437740589852e-12
+    },
+    {
+      "id": 49,
+      "seek": 22806,
+      "start": 244.94,
+      "end": 246.06,
+      "text": " i would say that's like",
+      "tokens": [
+        51209,
+        741,
+        576,
+        584,
+        300,
+        311,
+        411,
+        51265
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9683753742891199,
+      "compression_ratio": 0.9318181818181818,
+      "no_speech_prob": 1.4535437740589852e-12
+    },
+    {
+      "id": 50,
+      "seek": 22806,
+      "start": 249.1,
+      "end": 256.06,
+      "text": " make sure that",
+      "tokens": [
+        51417,
+        652,
+        988,
+        300,
+        51765
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9683753742891199,
+      "compression_ratio": 0.9318181818181818,
+      "no_speech_prob": 1.4535437740589852e-12
+    },
+    {
+      "id": 51,
+      "seek": 25806,
+      "start": 258.06,
+      "end": 272.06,
+      "text": " okay",
+      "tokens": [
+        50365,
+        1392,
+        51065
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5518820285797119,
+      "compression_ratio": 0.3333333333333333,
+      "no_speech_prob": 7.372407372085998e-12
+    }
+  ],
+  "language": "en"
+}
