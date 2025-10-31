@@ -1,6 +1,9 @@
 checkpoints/
 data/
 ESD_preprocessed/
+speaker_recognition.py
+audio2text.py
+transcripts_output/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
