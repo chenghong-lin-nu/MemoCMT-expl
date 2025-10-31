@@ -23,7 +23,7 @@ result = whisperx.align(result["segments"], model_a, metadata, audio_file, devic
 print('After alignment:', result['segments'])
 
 # # 3. Assign speakers
-diarize_model = DiarizationPipeline(use_auth_token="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", device=device)
+diarize_model = DiarizationPipeline(use_auth_token="[your_auth_token]", device=device)
 diarize_segments = diarize_model(audio_file)
 result = whisperx.assign_word_speakers(diarize_segments, result)
 
